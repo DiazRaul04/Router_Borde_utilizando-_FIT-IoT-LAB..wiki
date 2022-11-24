@@ -75,12 +75,24 @@ No anteponer sudo o encontrarse logeado como superusuario. Considere usarlo como
 
 ### Creación de experimento en FIT IoT-LAB
 Empezamos ejecutando un experimento, para ello seleccionamos "Nuevo experimento" del portal principal, luego buscamos el nombre y el tiempo de ejecución, posteriormente seleccionamos los nodos, nos aseguramos que sean hardware OpenMote-b y estén en el base de datos de la prueba de Strasbourg también, que sugirió Seleccione el nodo, que está libre (activo) y finalmente, en la visualización del experimento, determinamos el número del nodo que se asignará como un enrutador de borde, para un mejor manejo se recomienda poner al primer nodo de la lista como el de borde, para no confundirse . A continuación se muestra una captura de pantalla del proceso descrito.
+
 Primero ingresamos a nuestra cuenta de FIT IoT-LAB, y ponemos nuevo experimento.
 ![images](https://user-images.githubusercontent.com/83800392/203705995-017bee84-1e21-42e6-9322-7eb9ace00440.png)
 
+Una vez abierta la siguiente pantalla, llenamos los solicitado, el nombre de proyecto, el tiempo para su ejecución y agregamos los nodos.
+
 ![image](https://user-images.githubusercontent.com/83800392/203706418-ec3fd9d4-f501-49e7-a8cd-100d06e8556f.png)
+
+Para agregar los nodos escogemos las propiedades, donde destacamos el número de nodos, en este caso 3.
+
 ![image](https://user-images.githubusercontent.com/83800392/203706567-5690bfee-c849-4523-a00a-89c971887d1e.png)
+
+Seguimos y escogemos los host name de los nodos, en otras palabras escogemos los nodos que estén libres.
+
 ![image](https://user-images.githubusercontent.com/83800392/203706781-23327188-cfc0-4e6f-896e-b1f0bbf765c1.png)
+
+Creamos y verificamos lo que creamos, primero con el tiempo y el estado del experimento, luego en la otra ventana vemos los detalles de los nodos.
+
 ![image](https://user-images.githubusercontent.com/83800392/203706975-fc30ea21-5f46-442e-8725-0ba2c49e0c4c.png)
 ![image](https://user-images.githubusercontent.com/83800392/203707023-ff7e71c1-ea6f-4061-b9fa-abc72077f2b8.png)
 
@@ -91,6 +103,12 @@ Esta configuración es necesaria para que el enrutador de borde distribuya los p
 cd iot-lab/parts/RIOT/examples/gnrc_border_router
 sudo ethos_uhcpd.py openmoteb-3 tap0 2a07:2e40:fffe:00ff::/64
 ```
+
+Después de usar el comando de distribución de prefijo ipv6, cargue el archivo de firmware en los nodos que actúan como enrutadores de borde. Consulte "Asignación de firmware a nodos de topología" para guiarlo a través de este proceso.
+
+![image](https://user-images.githubusercontent.com/83800392/203709887-17773b2b-9d32-4460-a089-8357a8c42d63.png)
+
+## Configuración de firmware para nodos clientes
 
 
 
