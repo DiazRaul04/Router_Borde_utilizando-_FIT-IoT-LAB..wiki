@@ -109,8 +109,17 @@ Después de usar el comando de distribución de prefijo ipv6, cargue el archivo 
 ![image](https://user-images.githubusercontent.com/83800392/203709887-17773b2b-9d32-4460-a089-8357a8c42d63.png)
 
 ## Configuración de firmware para nodos clientes
+ Dado que hay dos nodos que actuarán como clientes, es necesario compilar el firmware que se cargará en ellos. Así que usemos el ejemplo _**gnrc_networking**_ esta vez. Primero vamos a la biblioteca que contiene este ejemplo, luego procedemos a compilarlo y especificar las propiedades de la transferencia, tales como: el canal de transferencia y el mapa en el que se utilizará. Finalmente, copiamos el archivo .elf al almacenamiento local usando el comando scp.
 
+```
+cd iot-lab/parts/RIOT/examples/gnrc_networking
+source /opt/riot.source
+make DEFAULT_CHANNEL=21 BOARD=openmote-b clean all
+scp rdiaz@strasbourg.iot-lab.info:/senslab/users/rdiaz/iot-lab/parts/RIOT/examples/gnrc_networking/bin/openmote-b/gnrc_networking.elf /home/osboxes/Documents/Firnware/nodos.elf
 
+```
+
+![image](https://user-images.githubusercontent.com/83800392/203711602-58fc4406-5363-4e75-ade8-645f21d817ec.png)
 
 
 
