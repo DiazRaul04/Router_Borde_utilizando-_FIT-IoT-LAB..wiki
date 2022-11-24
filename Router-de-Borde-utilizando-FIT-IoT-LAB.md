@@ -121,6 +121,40 @@ scp rdiaz@strasbourg.iot-lab.info:/senslab/users/rdiaz/iot-lab/parts/RIOT/exampl
 
 ![image](https://user-images.githubusercontent.com/83800392/203711602-58fc4406-5363-4e75-ade8-645f21d817ec.png)
 
+## Asignación de firmware en nodos de topología
+
+Una vez que tengamos el firmware para los nodos de topología, debemos cargarlos en la simulación para que podamos cargar el firmware adecuado para cada nodo desde la ventana principal del experimento.
+
+### Router de borde
+
+Seleccionamos el nodo para el cual necesitamos compilar el firmware y procedemos a cargar el archivo **_.elf_**. Es importante realizar este procedimiento después de implementar los prefijos IPv6.
+
+![image](https://user-images.githubusercontent.com/83800392/203712237-5b97bd54-fee3-4402-bcbd-e4846314ec5f.png)
+![image](https://user-images.githubusercontent.com/83800392/203712466-00620e85-37df-42d1-83b1-692e5822d4f9.png)
+
+### Nodos 
+Para ambos nodos de topología usaremos el mismo firmware, el mismo archivo .elf ejecutado desde el ejemplo _**gnrc_networking**_. Esto muestra el proceso de carga del firmware en el nodo para que lo repita el resto de nodos.
+![image](https://user-images.githubusercontent.com/83800392/203712788-b13af0d4-f04d-48d5-a207-c53a91a122de.png)
+![image](https://user-images.githubusercontent.com/83800392/203712926-c86afbca-b371-40c8-a8ae-139b9e481711.png)
+
+### Ejecución 
+Estamos realizando experimentos para probar su funcionalidad. En el primer paso, hacemos clic en el ícono "reproducir" para cada nodo, luego abrimos la terminal del nodo cliente y lo reiniciamos para poder usarlos.
+
+![image](https://user-images.githubusercontent.com/83800392/203713363-b43f6a94-7eb6-41ab-85dd-17f4cf97c4bc.png)
+![image](https://user-images.githubusercontent.com/83800392/203713550-c8d19f2d-4472-4a4b-b011-c6090ff63228.png)
+
+Comprobamos la asignación de direcciones IPv6 en el nodo, para ello usamos el siguiente comando en la terminal del nodo cliente.
+`ifconfig 7`
+![image](https://user-images.githubusercontent.com/83800392/203714205-f1669ee0-025b-4f98-9b92-8d4feb91e2e1.png)
+
+Finalmente, hicimos ping a los nodos para verificar la conectividad y no se observó pérdida de paquetes, lo que indica que la red funciona correctamente. Para hacer ping, usamos el comando ping6 seguido de la dirección IPV6 que comienza con el prefijo 2a07 y encuentra el %7 al final de la dirección IP, como se muestra a continuación.
+`ping6 2a07:2e40:fffe:a3:ac8d:fee1:2006:c244%7`
+![image](https://user-images.githubusercontent.com/83800392/203715803-22b89c90-27a3-45c8-b5f4-0a47eb1bf02f.png)
+
+
+
+
+
 
 
 
