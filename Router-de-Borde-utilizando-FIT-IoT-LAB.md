@@ -46,6 +46,19 @@ git clone https://github.com/iot-lab/iot-lab.git
 cd iot-lab
 make
 ```
+![image](https://user-images.githubusercontent.com/83800392/203700232-3f4fd663-b6aa-455d-b93e-79fe1930eb4f.png)
+
+Seguimos eligiendo el SO que se ejecutará en la placa, para ello elegimos RIOT y seguimos buscando el ejemplo **gnrc_border_router**, el mismo que se utilizará para este nodo, luego seguimos cargando y compilando la placa openmote de ejemplo .b especificar las funciones de compilación; tasa de símbolo y canal en el que operará.
+
+```
+make setup-riot 
+cd parts/RIOT/examples/gnrc_border_router
+source /opt/riot.source
+make ETHOS_BAUDRATE=115200 DEFAULT_CHANNEL=21 BOARD=openmote-b clean all
+```
+
+![image](https://user-images.githubusercontent.com/83800392/203701115-b543633b-e737-490c-8d7f-0871dd9abbb9.png)
+
 
 
 
