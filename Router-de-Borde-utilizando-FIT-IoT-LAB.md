@@ -154,7 +154,7 @@ Finalmente, hicimos ping a los nodos para verificar la conectividad y no se obse
 
 
 
-VIDEO DEMOSTRATIVO DE LA PRACTICA DE ROUTER DE BORDE
+[VIDEO DEMOSTRATIVO DE LA PRACTICA DE ROUTER DE BORDE](https://youtu.be/xgYwQkBd9pQ)
 
 
 
