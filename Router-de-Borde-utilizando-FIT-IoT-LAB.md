@@ -8,6 +8,8 @@ Emulación de un router de borde con nodos OpenMote-b de Strasbourg que nos ofre
 - Maquina Virtual Linux: Debian 10 Buster
 - Cuenta en FIT IoT-LAB
 - Acceso a Internet
+## PRESENTACIÓN
+Mi nombre es Raúl Díaz estudiante de la carrera de ingeniería en Telecomunicaciones de la Universidad Técnica del Norte de Ibarra - Ecuador, este es del desarrollo de un proyecto sobre el Router de Borde para la materia de IoT.
 
 
 ## DESAROLLO
